@@ -1,0 +1,11 @@
+# E37 — Writing Postcards at Her Desk
+
+**Finalized 2026-11-29.** The thoughtful, slow-Sunday facet. Direction chosen by the 2026-11-29 draft itself (no pick came in from the E37 pick-ahead offered 2026-11-27: baking at home / writing postcards / slow breakfast at home).
+
+Emily spends a quiet Sunday morning at her desk by the window, writing postcards — a small stack of blank postcards, a couple of pens, a mug beside her. Line: "Some Sundays are for slow letters — the kind you can actually hold." — the second episode line in a row that does NOT open with "Okay", per the user's standing rule from 2026-11-27.
+
+**Generation:** one pass, kept. Local clip: `workspace/imagine_media/media-generation-e37-writing-postcards-0-feaec91b-4c92-484a-969d-5722b281c6e6.mp4` — 10.0s, 720×1280, audio. Verification: the desk by the window reads beautifully in morning light; the same blue pen and same postcard carry through every beat; freckles are light and few at 3s, 5s and 7s — the lighter-freckles rule held there; at 9s she turns to camera with a warm smile and open eyes; outfit exactly the proposal (soft cream knit sweater); only her two hands, no other people. Flagged misses reported before the keep: **the beats don't separate — the worst yet on this** — the 3s, 5s and 7s frames are nearly the same shot (she's writing in all three); the 4–6s pause-and-read beat never happens (the pen is still on the card at 5s) and the 6–8s look-up to camera doesn't happen at 7s (she's still looking down); the turn to camera only comes at 9s; the handwriting is visible on the finished postcard at 9s (blue ink, small script — no words readable in the sampled frame, but closer to legible than the soft scribble the storyboard wanted); freckles read a touch heavier at 9s than at 3s/5s/7s, and her bob reads a touch longer than the locked short bob at 9s. Thumbnail from the 9s frame.
+
+Drive: folder `E37 - Writing Postcards at Her Desk` (id `1WwMpQhv73THaP-TqPfUxFhTuWRqqe1Qq`); video `E37 - Writing Postcards at Her Desk (final).mp4` (id `1tgir85tcJKu0zNqCW1HSpx48Pvf91TTr`); thumbnail `E37 - Thumbnail.jpg` (id `1ZdJ-BxchcPXi6cmhHG1xxkCc7s0ECXQS`).
+
+Homepage card: `data-tags="home"`, facet "At home", inserted at the top of the grid, above E36.
