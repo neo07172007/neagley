@@ -1,0 +1,17 @@
+# E42 — First Time Bouldering
+
+**Finalized 2026-12-11.** The sporty facet — a first climbing episode, and a first indoor bouldering episode.
+
+**Direction:** picked by the user 2026-12-10 (from 3 fresh ideas offered that day: morning yum cha / indoor bouldering / afternoon at the arcade), replacing the tai chi at dawn plan for Friday after the forecast turned to showers (60–70% rain, wet lawn at dawn). Tai chi moves to Monday Dec 14. Venue groundwork verified 2026-12-10: Just Climb Tai Koo, Room 01, 6/F, 1001 King's Road, Quarry Bay — ~3,000 sq ft, bouldering walls (top rope only at San Po Kong), beginner bouldering class HKD$398 (50-min coached session + full-day climbing), day pass adult HKD$278, no booking needed for bouldering; weekdays 14:00–23:00, so the episode is an afternoon visit. Reference photos: `hidden_files/bouldering-refs/just-climb-tai-koo-wide.jpg` and `just-climb-tai-koo-climbing.jpg` (visually checked 2026-12-10). Friday's weather re-checked the morning of 2026-12-11: rainy all day, high ~19–20°C, rain 100%, easing to showers ~40% around 14:00 — the episode is fully indoors.
+
+**Line:** "First time bouldering — and I'm already planning my next climb." The seventh episode line in a row that does NOT open with "Okay", per the user's standing rule from 2026-11-27.
+
+**Outfit:** dark teal fitted athletic tee, black leggings, rented climbing shoes, hair down in her bob, natural look.
+
+**Setting:** Just Climb Tai Koo bouldering area — three angled walls (white + wood) covered in multicoloured holds (blue, red, green, yellow, purple, orange) and geometric volumes, thick grey crash mats, industrial concrete ceiling with fluorescent tubes, big windows on the left. Friday afternoon; she is already at the front desk at open (no walking-to-the-gym sequence, no outdoor shots).
+
+**Pass 1 (kept)** `workspace/imagine_media/media-generation-e42-indoor-bouldering-0-45615fd3-b0d6-4b88-a497-9c9793c12ce1.mp4` — 10.0s, **720×1280** (the usual size), audio. Generated with master photo + front close-up + both Just Climb refs. Verification: the gym reads against the references in every beat; the payment beat lands at 1s (card tap, shoes in hand); the coach points out the blue route at 3s and she grips those same blue holds at 5s; the down-climb and sit reads at 7s (seated on the mats, smiling, chalk on her hands); the line beat lands at 8s, eyes open to camera mid-line; outfit exactly the proposal; no outdoor shots, no rain, opens at the front desk. Flagged before the keep: legible "JUST CLIMB" sign at 3s (same pattern as E21/E26/E31/E35/E39/E40/E41); the beats run late at the 6s boundary — at 6s she's still on the wall, so the climb and down-climb beats don't separate cleanly and the descent itself isn't frozen in any sampled frame (6s on the wall, 7s seated); freckles read heavier in the 8s/9s close-ups than the master photo (moderate, not the densest yet); her bob reads a touch longer than the locked short bob at 9s. The spoken line was not verified by transcription. **User kept it 2026-12-11 09:45 HKT (one pass).**
+
+**Drive:** folder `E42 - First Time Bouldering` id `1UQXTL-hUJX4_btfyA1F2saxucAHykU3A`; video `E42 - First Time Bouldering (final).mp4` id `1X0WeKcBQGvd0OfipFSq9J6DIV_b3H5AL`; thumbnail (8s frame) `E42 - Thumbnail.jpg` id `1xJL7ZL0H4Ybl1WNyukt2jaBrVgHbLhQM`.
+
+**Card:** `data-tags="out"`, facet "Out & about", at the top of the grid above E41.
